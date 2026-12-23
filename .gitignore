@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+Library/
+Temp/
+Logs/
+UserSettings/
+.vs/
+*.csproj.user

@@ -1,0 +1,24 @@
+{
+  "name": "com.sdasd.ground-drops",
+  "displayName": "Ground Drop Stack & Pickup",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Spatially bucketed world-item merging with transactional pickup reservations and partial acceptance.",
+  "license": "MIT",
+  "author": {
+    "name": "sdssdsdsddss",
+    "url": "https://github.com/sdssdsdsddss"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdssdsdsddss/unity-ground-drop-pickup.git"
+  },
+  "documentationUrl": "https://github.com/sdssdsdsddss/unity-ground-drop-pickup#readme",
+  "samples": [
+    {
+      "displayName": "Quick Start",
+      "description": "Minimal Unity integration example",
+      "path": "Samples~/Quick Start"
+    }
+  ]
+}
